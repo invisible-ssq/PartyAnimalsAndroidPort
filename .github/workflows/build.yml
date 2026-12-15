@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set Unity Version
-        run: echo "UNITY_VERSION=${{ github.event.inputs.unity_version || \"2019.4.36f1\" }}" >> $GITHUB_ENV
+        run: echo "UNITY_VERSION=${{ github.event.inputs.unity_version || 2019.4.36f1 }}" >> $GITHUB_ENV
 
       - name: Cache Library
         uses: actions/cache@v4
@@ -38,7 +38,7 @@ jobs:
         shell: bash
 
       - name: Unity build
-        uses: gameci/unity-builder@v4.3.1
+        uses: gameci/unity-builder@v4.2.5
         with:
           unity:
             archive: ${{ env.UNITY_VERSION }}
