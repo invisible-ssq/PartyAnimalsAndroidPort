@@ -16,11 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: gameci/unity:2019.4.36f1-il2cpp-linux
-    env:
-      UNITY_VERSION: ${{ github.event.inputs.unity_version || "2019.4.36f1" }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Set Unity Version
+        run: echo "UNITY_VERSION=${{ github.event.inputs.unity_version || \"2019.4.36f1\" }}" >> $GITHUB_ENV
 
       - name: Cache Library
         uses: actions/cache@v4
