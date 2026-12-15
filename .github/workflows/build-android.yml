@@ -15,7 +15,10 @@ jobs:
         with:
           unityVersion: 2019.4.36f1
           targetPlatform: Android
-          customContainerOptions: \"--privileged\"
-          unityLicense: ${{ secrets.UNL_USERNAME }},${{ secrets.UNL_EMAIL }},${{ secrets.UNL_PASSWORD }}
+          customContainerOptions: "--privileged"
           buildName: PartyAnimalsDemo
           buildMethodName: BuildScript.BuildAndroid
+        env:
+          UNITY_USERNAME: ${{ secrets.UNL_USERNAME }}
+          UNITY_EMAIL: ${{ secrets.UNL_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNL_PASSWORD }}
