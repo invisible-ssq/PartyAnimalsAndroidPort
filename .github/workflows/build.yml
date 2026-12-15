@@ -8,12 +8,16 @@ on:
         default: "2019.4.36f1"
         type: string
         required: true
+  push:
+    branches: [main]
 
 jobs:
   build:
     runs-on: ubuntu-latest
     container:
       image: gameci/unity:2019.4.36f1-il2cpp-linux
+    env:
+      UNITY_VERSION: ${{ github.event.inputs.unity_version || "2019.4.36f1" }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -22,7 +26,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: Library
-          key: Library-${{ inputs.unity_version }}-${{ hashFiles("**") }}
+          key: Library-${{ env.UNITY_VERSION }}-${{ hashFiles("**") }}
 
       - name: Personal license activation
         run: |
@@ -36,7 +40,7 @@ jobs:
         uses: gameci/unity-builder@v4.3.1
         with:
           unity:
-            archive: ${{ inputs.unity_version }}
+            archive: ${{ env.UNITY_VERSION }}
             modules:
               - com.unity.modules.jsonserialize
               - com.unity.modules.androidjni
