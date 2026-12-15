@@ -11,7 +11,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unity Build
-        uses: game-ci/unity-builder@v4.2.5
+        uses: game-ci/unity-builder@v4.2.3
         with:
           unityVersion: 2019.4.36f1
           targetPlatform: Android
