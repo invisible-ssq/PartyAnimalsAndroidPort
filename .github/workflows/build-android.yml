@@ -1,4 +1,4 @@
-name: Build Party Animals Demo APK (Android arm64)
+name: Build Party Animals Demo APK
 
 on:
   workflow_dispatch:
