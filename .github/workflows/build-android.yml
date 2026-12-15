@@ -1,0 +1,58 @@
+name: Build Party Animals Demo APK (Android arm64)
+
+on:
+  workflow_dispatch:
+    inputs:
+      unity_version:
+        description: "Unity version"
+        default: "2019.4.36f1"
+        type: string
+        required: false
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set Unity Version
+        run: echo "UNITY_VERSION=${{ github.event.inputs.unity_version || '2019.4.36f1' }}" >> $GITHUB_ENV
+
+      - name: Cache Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ env.UNITY_VERSION }}-${{ hashFiles('**') }}
+
+      - name: Personal license activation
+        run: |
+          echo "username=${{ secrets.UNL_USERNAME }}" > /tmp/unl.txt
+          echo "password=${{ secrets.UNL_PASSWORD }}" >> /tmp/unl.txt
+          echo "mail=${{ secrets.UNL_EMAIL }}" >> /tmp/unl.txt
+          cat /tmp/unl.txt | /opt/unity/Editor/unity -inbatch -nographics -quit -activate -username ${{ secrets.UNL_USERNAME }} -password ${{ secrets.UNL_PASSWORD }} -email ${{ secrets.UNL_EMAIL }}
+        shell: bash
+
+      - name: Unity build
+        uses: gameci/unity-builder@v4.2.5
+        with:
+          unity:
+            archive: ${{ env.UNITY_VERSION }}
+            modules:
+              - com.unity.modules.jsonserialize
+              - com.unity.modules.androidjni
+              - com.unity.modules.unitywebrequest
+              - com.unity.modules.unitywebrequestassetbundle
+              - com.unity.modules.unitywebrequestaudio
+              - com.unity.modules.unitywebrequesttexture
+              - com.unity.modules.unitywebrequestwww
+              - com.unity.modules.particlesystem
+              - com.unity.modules.physics
+              - com.unity.modules.terrain
+              - com.unity.modules.vehicles
+              - com.unity.modules.video
+              - com.unity.modules.xr
+            target:
+              - Android
