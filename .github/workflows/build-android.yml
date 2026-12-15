@@ -1,4 +1,4 @@
-name: Build Party Animals Demo
+-e name: Build Party Animals Demo APK
 
 on:
   workflow_dispatch:
@@ -13,6 +13,5 @@ jobs:
       - name: Unity Build
         uses: gameci/unity-builder@v4.2.5
         with:
-          unity:
-            archive: "2019.4.36f1"
-            target: Android
+          unityVersion: 2019.4.36f1
+          targetPlatform: Android
