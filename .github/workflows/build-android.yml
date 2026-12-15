@@ -1,4 +1,4 @@
-name: Build Party Animals Demo Android
+name: Build Party Animals Demo
 
 on:
   workflow_dispatch:
