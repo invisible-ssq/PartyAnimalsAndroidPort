@@ -1,0 +1,17 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1185674625	Play_GME_Receive			\GME\Play_GME_Receive	
+	1709888342	Resume_GME_Receive			\GME\Resume_GME_Receive	
+	2117145127	Pause_GME_Receive			\GME\Pause_GME_Receive	
+	2793175796	Play_GME_Send			\GME\Play_GME_Send	
+	2806955317	Resume_GME_Send			\GME\Resume_GME_Send	
+	2839222858	Stop_GME_Send			\GME\Stop_GME_Send	
+	4154133439	Stop_GME_Receive			\GME\Stop_GME_Receive	
+	4216315522	Pause_GME_Send			\GME\Pause_GME_Send	
+
+Effect plug-ins	ID	Name	Type				Notes
+	781273937	Tencent_GME_Send_(Custom)	Tencent GME Send			
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	1025005582	Tencent GME Receive	Tencent GME Receive		\Actor-Mixer Hierarchy\GME\GME_Receive\Tencent GME Receive	
+	1038254316	Tencent GME Source	Tencent GME Source		\Actor-Mixer Hierarchy\GME\GME_Send\Tencent GME Source	
+

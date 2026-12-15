@@ -1,0 +1,20 @@
+namespace MessagePack.Formatters;
+
+public class NilFormatter : IMessagePackFormatter<Nil>, IMessagePackFormatter
+{
+	public static readonly IMessagePackFormatter<Nil> Instance = new NilFormatter();
+
+	private NilFormatter()
+	{
+	}
+
+	public int Serialize(ref byte[] bytes, int offset, Nil value, IFormatterResolver typeResolver)
+	{
+		return MessagePackBinary.WriteNil(ref bytes, offset);
+	}
+
+	public Nil Deserialize(byte[] bytes, int offset, IFormatterResolver typeResolver, out int readSize)
+	{
+		return MessagePackBinary.ReadNil(bytes, offset, out readSize);
+	}
+}

@@ -1,0 +1,18 @@
+﻿#																		
+Name	MaxHealth	MaxPower	PowerConsumptionSpeed	PowerRegenerationSpeed	HealthRecoverSpeed	DizzyRecoverSpeed	AntiElectrifiedMinDuration	AntiElectrifiedMaxDuration	AntiElectrifiedRiseSpeed	AntiElectrifiedDropSpeed	customBankName	standingId	walkingId	runningId	useDefaultSound	speedThresholdL1	speedThresholdL2	speedThresholdL3
+string	int	int	int	int	int	int	int	int	int	int	string	string	string	string	bool	float	float	float
+															true	0	3	15
+Dinosaur	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Duck	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Underbite	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Shark	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Nemo	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Karatan	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Macchiato	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Kato	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Kiko	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Unicorn	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Carrot	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Vutka	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Otter	100	100	100	100	1	100	100	100	100	100					true	0	3	15
+Furry	100	100	100	100	1	100	100	100	100	100					true	0	3	15

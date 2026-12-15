@@ -1,0 +1,115 @@
+Event	ID	Name			Wwise Object Path	Notes
+	370056996	Stop_Gas_Burner			\Environment\LollipopFactory\Stop_Gas_Burner	
+	446284512	Stop_ConveyorBelt			\Environment\LollipopFactory\Stop_ConveyorBelt	
+	487709399	Stop_Emt_Missile_Hatch_Open			\Environment\RedOctober\Stop_Emt_Missile_Hatch_Open	
+	549271502	Play_ConveyorBelt			\Environment\LollipopFactory\Play_ConveyorBelt	
+	664118765	Play_Amb_Ocean			\Environment\RedOctober\Play_Amb_Ocean	
+	819489273	AMB_Volume_Relase			\UI\AMB_Volume_Relase	
+	1089426741	Stop_Emt_Submarine_Alarm			\Environment\RedOctober\Stop_Emt_Submarine_Alarm	
+	1155719788	Music_Volume_Relase			\UI\Music_Volume_Relase	
+	1347749126	Stop_Emt_Missile_Fire			\Environment\RedOctober\Stop_Emt_Missile_Fire	
+	1356291857	Play_Emt_Missile_Hatch_Open			\Environment\RedOctober\Play_Emt_Missile_Hatch_Open	
+	1369861468	Play_Emt_Submarine_Radar			\Environment\RedOctober\Play_Emt_Submarine_Radar	
+	1402762132	Play_Emt_Missile_Steam			\Environment\RedOctober\Play_Emt_Missile_Steam	
+	1435751831	Play_Rock_Hit			\Old\Test\Play_Rock_Hit	
+	1461653335	Play_Emt_Submarine_Alarm			\Environment\RedOctober\Play_Emt_Submarine_Alarm	
+	1579602670	Stop_Emt_Submarine_Radar			\Environment\RedOctober\Stop_Emt_Submarine_Radar	
+	1771792308	SFX_Volume_Relase			\UI\SFX_Volume_Relase	
+	1863177315	Role_Volume_Relase			\UI\Role_Volume_Relase	
+	1910159950	Role_Volume_Press			\UI\Role_Volume_Press	
+	1984956505	Play_Computer			\Environment\LollipopFactory\Play_Computer	
+	2074044920	Play_Emt_Missile_Fire			\Environment\RedOctober\Play_Emt_Missile_Fire	
+	2121671782	Start_Loading			\Music\UI\Start_Loading	
+	2122176292	Enter_Ichiban			\Music\Level\Enter_Ichiban	
+	2201264772	AMB_Volume_Press			\UI\AMB_Volume_Press	
+	2354298163	Stop_Emt_Missile_Launch			\Environment\RedOctober\Stop_Emt_Missile_Launch	
+	2409810141	Enter_Room			\Music\UI\Enter_Room	
+	2503611431	Stop_ContainerClose			\Environment\LollipopFactory\Stop_ContainerClose	
+	2514254079	Stop_Concrete_Mixer			\Environment\LollipopFactory\Stop_Concrete_Mixer	
+	2540281529	UI_Volume_Relase			\UI\UI_Volume_Relase	
+	2610068306	Stop_Emt_Missile_Steam			\Environment\RedOctober\Stop_Emt_Missile_Steam	
+	2628144521	Master_Volume_Relase			\UI\Master_Volume_Relase	
+	2701037393	Enter_Lollipop			\Music\Level\Enter_Lollipop	
+	2828764787	Stop_Computer			\Environment\LollipopFactory\Stop_Computer	
+	2864239573	Play_Emt_Missile_Launch			\Environment\RedOctober\Play_Emt_Missile_Launch	
+	2909621556	Master_Volume_Press			\UI\Master_Volume_Press	
+	2932040671	Play_Music			\Music\Play_Music	
+	2982686905	End_Tutorial			\Music\UI\End_Tutorial	
+	2989282553	End_Loading			\Music\UI\End_Loading	
+	3022229095	Play_Emt_Missile_Hatch_Close			\Environment\RedOctober\Play_Emt_Missile_Hatch_Close	
+	3038789574	Play_Rock_Drag			\Old\Test\Play_Rock_Drag	
+	3050908099	Music_Volume_Press			\UI\Music_Volume_Press	
+	3065709117	Stop_Emt_Missile_Hatch_Close			\Environment\RedOctober\Stop_Emt_Missile_Hatch_Close	
+	3177644737	Play_ContainerClose			\Environment\LollipopFactory\Play_ContainerClose	
+	3317487022	Stop_Emt_Submarine_Cruising			\Environment\RedOctober\Stop_Emt_Submarine_Cruising	
+	3325176822	Enter_BrokenArrow			\Music\Level\Enter_BrokenArrow	
+	3355033588	Enter_Lobby			\Music\UI\Enter_Lobby	
+	3386221931	SFX_Volume_Press			\UI\SFX_Volume_Press	
+	3432452443	Play_CarBox			\Environment\LollipopFactory\Play_CarBox	
+	3485973930	Play_Gas_Burner			\Environment\LollipopFactory\Play_Gas_Burner	
+	3509481759	Enter_RedOctober			\Music\Level\Enter_RedOctober	
+	3690140676	Play_Emt_Submarine_Cruising			\Environment\RedOctober\Play_Emt_Submarine_Cruising	
+	3754588228	UI_Volume_Press			\UI\UI_Volume_Press	
+	3987009443	Stop_Amb_Ocean			\Environment\RedOctober\Stop_Amb_Ocean	
+	3991473304	Start_Tutorial			\Music\UI\Start_Tutorial	
+	4090109917	Play_Concrete_Mixer			\Environment\LollipopFactory\Play_Concrete_Mixer	
+	4265538557	Enter_Hall			\Music\UI\Enter_Hall	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3985978407	HatchRotation			\Environment\RedOctober\HatchRotation	
+
+Switch	ID	Name	Switch Group			Notes
+	626916951	Quarter	HatchRotation			
+	766521211	Zero	HatchRotation			
+	2510516222	Full	HatchRotation			
+	3633416822	Half	HatchRotation			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	1176052424	Location			\Character\Location	
+	2177735725	Music_Level			\Music\Music_Level	
+	2963319199	Music_UI			\Music\Music_UI	
+	3948404535	IsLoading			\Music\IsLoading	
+	3991942870	Music			\Music\Music	
+
+State	ID	Name	State Group			Notes
+	674522502	Land	Location			
+	748895195	None	Location			
+	1050421051	Air	Location			
+	2213237662	Underwater	Location			
+	748895195	None	Music_Level			
+	1380068501	Level_Lollipop	Music_Level			
+	2198045787	Level_RedOctober	Music_Level			
+	2589466450	Level_BrokenArrow	Music_Level			
+	2874250752	Level_Ichiban	Music_Level			
+	290285391	Lobby	Music_UI			
+	748895195	None	Music_UI			
+	2077253480	Room	Music_UI			
+	2907714354	EndTutorial	Music_UI			
+	3633416828	Hall	Music_UI			
+	4186867365	StartTutorial	Music_UI			
+	748895195	None	IsLoading			
+	2452206122	False	IsLoading			
+	3053630529	True	IsLoading			
+	748895195	None	Music			
+	2177735725	Music_Level	Music			
+	2963319199	Music_UI	Music			
+
+Custom State	ID	Name	State Group	Owner		Notes
+	220441806	True	IsLoading	\Interactive Music Hierarchy\Default Work Unit\Music		
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	614507994	RoundProgress			\Environment\RoundProgress	
+	988953028	SFXVolume			\UI\User Control\SFXVolume	
+	2346531308	MusicVolume			\UI\User Control\MusicVolume	
+	2918011349	MasterVolume			\UI\User Control\MasterVolume	
+	3519441192	Velocity			\Old\Velocity	
+	3985978407	HatchRotation			\Environment\HatchRotation	
+
+Effect plug-ins	ID	Name	Type				Notes
+	394571	Wwise_RoomVerb_(Custom)	Wwise RoomVerb			
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	188094981	Main_Sence	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Music\Main_Sence_2A9C5D13.wem	188094981.wem	\Interactive Music Hierarchy\Default Work Unit\Music\UI\Hall\Main_Scene\Main_Sence	
+	284912375	Locker_Room	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Music\Locker_Room_2A9C5D13.wem	284912375.wem	\Interactive Music Hierarchy\Default Work Unit\Music\UI\Lobby\Locker_Room\Locker_Room	
+	672558713	Teaching	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Music\Teaching_2A9C5D13.wem	672558713.wem	\Interactive Music Hierarchy\Default Work Unit\Music\UI\Start_Tutorial\Teaching\Teaching	
+

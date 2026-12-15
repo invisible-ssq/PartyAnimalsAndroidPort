@@ -1,0 +1,101 @@
+#名字	#地图	#死斗模式	#Ai性格	#进攻意愿缩放系数	#躲避意愿缩放系数	#死区逃跑意愿缩放系数	#抛投玩家意愿缩放系数	#武器拾取意愿缩放系数	#描述
+	Map	GameType	Disposition	AttackPreferScale	FleePreferScale	DeadZonePreferScale	ThrowPreferScale	GrabWeaponPreferScale	# 
+int	string	string	string	float	float	float	float	float	#string
+									
+0	IChiBan	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1	
+1	IChiBan	DeathMatchSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+2	IChiBan	DeathMatchSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+3	IChiBan	DeathMatchSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+4	IChiBan	DeathMatchSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+5									
+6	IChiBan	DeathMatchTeamMode	DeadMatch_Default	1	1	1	1	1	
+7	IChiBan	DeathMatchTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+8	IChiBan	DeathMatchTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+9	IChiBan	DeathMatchTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+10	IChiBan	DeathMatchTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+11									
+12	IChiBan	RoundBaseSolo	DeadMatch_Default	1	1	1	1	1	
+13	IChiBan	RoundBaseSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+14	IChiBan	RoundBaseSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+15	IChiBan	RoundBaseSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+16	IChiBan	RoundBaseSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+17									
+18	IChiBan	RoundBaseTeamMode	DeadMatch_Default	1	1	1	1	1	
+19	IChiBan	RoundBaseTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+20	IChiBan	RoundBaseTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+21	IChiBan	RoundBaseTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+22	IChiBan	RoundBaseTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+23									
+24	RedOctober	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1	
+25	RedOctober	DeathMatchSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+26	RedOctober	DeathMatchSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+27	RedOctober	DeathMatchSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+28	RedOctober	DeathMatchSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+29									
+30	RedOctober	DeathMatchTeamMode	DeadMatch_Default	1	1	1	1	1	
+31	RedOctober	DeathMatchTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+32	RedOctober	DeathMatchTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+33	RedOctober	DeathMatchTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+34	RedOctober	DeathMatchTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+35									
+36	RedOctober	RoundBaseSolo	DeadMatch_Default	1	1	1	1	1	
+37	RedOctober	RoundBaseSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+38	RedOctober	RoundBaseSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+39	RedOctober	RoundBaseSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+40	RedOctober	RoundBaseSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+41									
+42	RedOctober	RoundBaseTeamMode	DeadMatch_Default	1	1	1	1	1	
+43	RedOctober	RoundBaseTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+44	RedOctober	RoundBaseTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+45	RedOctober	RoundBaseTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+46	RedOctober	RoundBaseTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+47									
+48	Loop	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1	
+49	Loop	DeathMatchSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+50	Loop	DeathMatchSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+51	Loop	DeathMatchSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+52	Loop	DeathMatchSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+53									
+54	Loop	DeathMatchTeamMode	DeadMatch_Default	1	1	1	1	1	
+55	Loop	DeathMatchTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+56	Loop	DeathMatchTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+57	Loop	DeathMatchTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+58	Loop	DeathMatchTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+59									
+60	BrokenArrow	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1	
+61	BrokenArrow	DeathMatchSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+62	BrokenArrow	DeathMatchSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+63	BrokenArrow	DeathMatchSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+64	BrokenArrow	DeathMatchSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+65									
+66	BrokenArrow	DeathMatchTeamMode	DeadMatch_Default	1	1	1	1	1	
+67	BrokenArrow	DeathMatchTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+68	BrokenArrow	DeathMatchTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+69	BrokenArrow	DeathMatchTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+70	BrokenArrow	DeathMatchTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+71									
+72	BrokenArrow	RoundBaseSolo	DeadMatch_Default	1	1	1	1	1	
+73	BrokenArrow	RoundBaseSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+74	BrokenArrow	RoundBaseSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+75	BrokenArrow	RoundBaseSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+76	BrokenArrow	RoundBaseSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+77									
+78	BrokenArrow	RoundBaseTeamMode	DeadMatch_Default	1	1	1	1	1	
+79	BrokenArrow	RoundBaseTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+80	BrokenArrow	RoundBaseTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+81	BrokenArrow	RoundBaseTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+82	BrokenArrow	RoundBaseTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+83									
+84	ShockWave	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1	
+85	ShockWave	DeathMatchSolo	DeadMatch_AttackPreferLow	1	1	1	1	1	
+86	ShockWave	DeathMatchSolo	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+87	ShockWave	DeathMatchSolo	DeadMatch_FleePreferLow	1	1	1	1	1	
+88	ShockWave	DeathMatchSolo	DeadMatch_FleePreferHigh	1	1	1	1	1	
+89									
+90	ShockWave	DeathMatchTeamMode	DeadMatch_Default	1	1	1	1	1	
+91	ShockWave	DeathMatchTeamMode	DeadMatch_AttackPreferLow	1	1	1	1	1	
+92	ShockWave	DeathMatchTeamMode	DeadMatch_AttackPreferHigh	1	1	1	1	1	
+93	ShockWave	DeathMatchTeamMode	DeadMatch_FleePreferLow	1	1	1	1	1	
+94	ShockWave	DeathMatchTeamMode	DeadMatch_FleePreferHigh	1	1	1	1	1	
+95	
+96	000_Tutorial	DeathMatchSolo	DeadMatch_Default	1	1	1	1	1

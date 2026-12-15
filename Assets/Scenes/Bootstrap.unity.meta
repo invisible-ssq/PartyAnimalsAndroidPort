@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Meta>
+  <importer>
+    <path>Assets/Scenes/Bootstrap.unity</path>
+    <guid>7c1e5a9b2d4f6081a3b5c7d9e1f2a4b6</guid>
+    <textMeta>
+      m_Line: 0
+      m_SelectedRoot: {fileID: 0}
+      m_Exclude: 0
+      m_AssetBundleName: 
+      m_AssetBundleVariant: 
+      m_DefaultImporterModule: {fileID: 0}
+      m_LeakDetectionEnabled: 0
+      m_IsTextMeshFont: 0
+      m_IsReadable: 1
+      m_IsSerialized: 1
+      m_Type: 3
+    </textMeta>
+  </importer>
+</Meta>

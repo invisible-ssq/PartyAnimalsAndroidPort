@@ -1,0 +1,30 @@
+﻿#名字	值	描述							
+id	roomName	pwdHash	gameModeType	isGaming	curPlayerNumber	ping	observerNum	closedSeatsMask	Description
+string	string	string	string	bool	int	int	int	string	string
+										
+1	1 HP submarine fight!!		DeathMatchSolo	TRUE	7	14	0	000000000000	DeathMatchSolo-GameScene-7/8-Low
+2	Join if you are not a coward		DeathMatchSolo	FALSE	5	5	0	000000000000	DeathMatchSolo-RoomScene-5/8-Low
+3	Candy Factory 200% stamina		DeathMatchTeamMode	TRUE	3	15	0	000000000000	DeathMatchTeamMode-RoomScene-3/8-Low
+4	Subway animal chilling session		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/6-Middle
+5	RealDino’s Custom Game		DeathMatchTeamMode	FALSE	4	40	0	000001000000	DeathMatchTeamMode-RoomScene-4/6-Middle
+6	1 HP Flags Capture		DeathMatchTeamMode	FALSE	6	50	0	000001000000	DeathMatchTeamMode-RoomScene-6/6-Middle-Private
+7	[4v4] No weapon + Punch only		DeathMatchTeamMode	TRUE	4	10	0	000001000000	DeathMatchTeamMode-GameScene-4/8-Middle
+8	Let’s tip the airplane!!		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/8-Middle-Private
+9	Cat skins only		DeathMatchTeamMode	TRUE	7	20	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private
+10	[1v7] Come fight me		DeathMatchTeamMode	TRUE	7	30	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private
+11	Candy Factory 200% stamina		DeathMatchTeamMode	TRUE	3	15	0	000000000000	DeathMatchTeamMode-RoomScene-3/8-Low
+12	Subway animal chilling session		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/6-Middle
+13	RealDino’s Custom Game		DeathMatchTeamMode	FALSE	4	40	0	000001000000	DeathMatchTeamMode-RoomScene-4/6-Middle
+14	1 HP Flags Capture		DeathMatchTeamMode	FALSE	6	50	0	000001000000	DeathMatchTeamMode-RoomScene-6/6-Middle-Private
+15	[4v4] No weapon + Punch only		DeathMatchTeamMode	TRUE	4	10	0	000001000000	DeathMatchTeamMode-GameScene-4/8-Middle
+16	Let’s tip the airplane!!		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/8-Middle-Private
+17	Cat skins only		DeathMatchTeamMode	TRUE	7	20	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private
+18	[1v7] Come fight me		DeathMatchTeamMode	TRUE	7	30	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private
+19	Candy Factory 200% stamina		DeathMatchTeamMode	TRUE	3	15	0	000000000000	DeathMatchTeamMode-RoomScene-3/8-Low
+20	Subway animal chilling session		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/6-Middle
+21	RealDino’s Custom Game		DeathMatchTeamMode	FALSE	4	40	0	000001000000	DeathMatchTeamMode-RoomScene-4/6-Middle
+22	1 HP Flags Capture		DeathMatchTeamMode	FALSE	6	50	0	000001000000	DeathMatchTeamMode-RoomScene-6/6-Middle-Private
+23	[4v4] No weapon + Punch only		DeathMatchTeamMode	TRUE	4	10	0	000001000000	DeathMatchTeamMode-GameScene-4/8-Middle
+24	Let’s tip the airplane!!		DeathMatchTeamMode	TRUE	5	80	0	000001000000	DeathMatchTeamMode-GameScene-5/8-Middle-Private
+25	Cat skins only		DeathMatchTeamMode	TRUE	7	20	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private
+26	[1v7] Come fight me		DeathMatchTeamMode	TRUE	7	30	0	000001000000	DeathMatchTeamMode-GameScene-7/8-Middle-Private

@@ -1,0 +1,3 @@
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	106185329	test	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\UI\test_4691FCA7.wem		\Actor-Mixer Hierarchy\UI\UI\Master_Volume_Press\test		20188
+

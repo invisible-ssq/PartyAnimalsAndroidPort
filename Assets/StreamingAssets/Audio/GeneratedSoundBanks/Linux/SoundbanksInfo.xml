@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Linux" BasePlatform="Linux" SchemaVersion="12" SoundbankVersion="135">
+	<RootPaths>
+		<ProjectRoot>E:\_Heo_Dev\Unity\Unity_WwiseProject\</ProjectRoot>
+		<SourceFilesRoot>E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\</SourceFilesRoot>
+		<SoundBanksRoot>E:\_Heo_Dev\Unity\Unity_WwiseProject\GeneratedSoundBanks\Linux\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>E:\_Heo_Dev\Unity\Unity_WwiseProject\GeneratedSoundBanks\Linux</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<StreamedFiles/>
+	<MediaFilesNotInAnyBank/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Language="SFX" Hash="3930444341">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+		</SoundBank>
+		<SoundBank Id="3157003241" Language="SFX" Hash="459630980">
+			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
+			<ShortName>Test</ShortName>
+			<Path>Test.bnk</Path>
+			<IncludedEvents>
+				<Event Id="1200880041" Name="PlayDrag" ObjectPath="\Events\Test Work Unit\PlayDrag" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="158649331" Language="SFX">
+							<ShortName>Drag_01.wav</ShortName>
+							<Path>SFX\Drag_01_D79FB2B7.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="490384923" Name="PlayFoot" ObjectPath="\Events\Test Work Unit\PlayFoot" DurationType="OneShot" DurationMin="0.025408" DurationMax="0.175034">
+					<IncludedMemoryFiles>
+						<File Id="85306748" Language="SFX">
+							<ShortName>03.wav</ShortName>
+							<Path>SFX\03_10C4C929.wem</Path>
+						</File>
+						<File Id="94820843" Language="SFX">
+							<ShortName>06.wav</ShortName>
+							<Path>SFX\06_10C4C929.wem</Path>
+						</File>
+						<File Id="173698791" Language="SFX">
+							<ShortName>04.wav</ShortName>
+							<Path>SFX\04_10C4C929.wem</Path>
+						</File>
+						<File Id="446933489" Language="SFX">
+							<ShortName>02.wav</ShortName>
+							<Path>SFX\02_10C4C929.wem</Path>
+						</File>
+						<File Id="543406956" Language="SFX">
+							<ShortName>05.wav</ShortName>
+							<Path>SFX\05_10C4C929.wem</Path>
+						</File>
+						<File Id="566761887" Language="SFX">
+							<ShortName>01.wav</ShortName>
+							<Path>SFX\01_10C4C929.wem</Path>
+						</File>
+						<File Id="929679060" Language="SFX">
+							<ShortName>07.wav</ShortName>
+							<Path>SFX\07_10C4C929.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{B573C283-700A-4FD5-AB7E-E70F407F5055}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{B573C283-700A-4FD5-AB7E-E70F407F5055}">
+							<Media>
+								<File Id="85306748"/>
+								<File Id="94820843"/>
+								<File Id="173698791"/>
+								<File Id="446933489"/>
+								<File Id="543406956"/>
+								<File Id="566761887"/>
+								<File Id="929679060"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{2DA36DE0-342B-436D-A6AC-100A7317E539}">
+							<Media>
+								<File Id="85306748"/>
+								<File Id="94820843"/>
+								<File Id="173698791"/>
+								<File Id="446933489"/>
+								<File Id="543406956"/>
+								<File Id="566761887"/>
+								<File Id="929679060"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="2470328564" Name="Intensity" ObjectPath="\Game Parameters\Test Work Unit\Intensity"/>
+			</GameParameters>
+			<SwitchGroups>
+				<SwitchGroup Id="4034326400" Name="ImpactMaterial" ObjectPath="\Switches\Test Work Unit\ImpactMaterial">
+					<Switches>
+						<Switch Id="2144363834" Name="Rock" ObjectPath="\Switches\Test Work Unit\ImpactMaterial\Rock"/>
+						<Switch Id="2473969246" Name="Metal" ObjectPath="\Switches\Test Work Unit\ImpactMaterial\Metal"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

@@ -1,0 +1,14 @@
+#名字	值								
+	Scenes								
+string	List<string>								
+									
+000_Tutorial	(	000_Tutorial-GamePlay|000_Tutorial	000_Tutorial-Ai|000_Tutorial	000_Tutorial-ArtLight|000_Tutorial	000_Tutorial-Audio|000_Tutorial	000_Tutorial-Areas|000_Tutorial	000_Tutorial-Art|000_Tutorial	)
+Ichiban	(	Ichiban-GamePlay|ichiban	Ichiban-Ai|ichiban	Ichiban-Ai-MlAgents|ichiban	Ichiban-ArtLight|ichiban-artLight	Ichiban-Audio|ichiban-audio	Ichiban-Areas|ichiban	Ichiban-Art|ichiban-art	)
+Loop	(	Loop-GamePlay|loop	Loop-Ai|loop	Loop-ArtLight|loop-artLight	Loop-Audio|loop-audio	Loop-Areas|loop	Loop-Art|loop-art	)
+BrokenArrow	(	BrokenArrow-GamePlay|brokenarrow	BrokenArrow-Ai|brokenarrow	BrokenArrow-ArtLight|brokenarrow-artLight	BrokenArrow-Audio|brokenarrow-audio	BrokenArrow-Areas|brokenarrow	BrokenArrow-Art|brokenarrow-art	)
+RedOctober	(	RedOctober-GamePlay|redoctober	RedOctober-Ai|redoctober	RedOctober-ArtLight|redoctober-artLight	RedOctober-Audio|redoctober-audio	RedOctober-Areas|redoctober	RedOctober-Art|redoctober-art	)
+ShockWave	(	ShockWave-GamePlay|shockwave	ShockWave-Ai|shockwave	ShockWave-ArtLight|shockwave-artLight	ShockWave-Audio|shockwave-audio	ShockWave-Areas|shockwave	ShockWave-Art|shockwave-art	)
+101_LollipopFactory	(	101_LollipopFactory-GamePlay|lollipopfactory	101_LollipopFactory-Ai|lollipopfactory	101_LollipopFactory-ArtLight|lollipopfactory-artLight	101_LollipopFactory-Audio|lollipopfactory-audio	101_LollipopFactory-Areas|lollipopfactory	101_LollipopFactory-Art|lollipopfactory-art	)
+102_SteamTrainRush	(	102_SteamTrainRush-GamePlay|102_SteamTrainRush	102_SteamTrainRush-Ai|102_SteamTrainRush	102_SteamTrainRush-ArtLight|102_SteamTrainRush-artLight	102_SteamTrainRush-Audio|102_SteamTrainRush-audio	102_SteamTrainRush-Areas|102_SteamTrainRush	102_SteamTrainRush-Art|102_SteamTrainRush-art	)
+103_AirportLobby	(	103_AirportLobby-GamePlay|103_AirportLobby	103_AirportLobby-Ai|103_AirportLobby	103_AirportLobby-ArtLight|103_AirportLobby-artLight	103_AirportLobby-Audio|103_AirportLobby-audio	103_AirportLobby-Areas|103_AirportLobby	103_AirportLobby-Art|103_AirportLobby-art	)
+104_BalloonRunner	(	104_BalloonRunner-GamePlay|104_BalloonRunner	104_BalloonRunner-Ai|104_BalloonRunner	104_BalloonRunner-ArtLight|104_BalloonRunner-artLight	104_BalloonRunner-Audio|104_BalloonRunner-audio	104_BalloonRunner-Areas|104_BalloonRunner	104_BalloonRunner-Art|104_BalloonRunner-art	)

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo Project="Unity_WwiseProject" Platform="Windows" BasePlatform="Windows">
+	<Plugins>
+		<Plugin Name="Wwise RoomVerb" ID="7733251" DLL="AkRoomVerb"/>
+		<Plugin Name="System" ID="11403271" DLL="DefaultSink"/>
+		<Plugin Name="No Output" ID="11862023" DLL="DefaultSink"/>
+		<Plugin Name="Tencent GME Source" ID="589894162" DLL="TencentGME"/>
+		<Plugin Name="Tencent GME Receive" ID="590025234" DLL="TencentGME"/>
+		<Plugin Name="Tencent GME Send" ID="590090771" DLL="TencentGME"/>
+		<Plugin Name="Tencent GME Session" ID="590156307" DLL="TencentGME"/>
+	</Plugins>
+</PluginInfo>

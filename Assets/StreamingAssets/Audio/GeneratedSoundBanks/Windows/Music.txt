@@ -1,0 +1,4 @@
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	199945676	LolliPop_Moonwalk	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Music\LolliPop_Moonwalk_2A9C5D13.wem		\Interactive Music Hierarchy\Default Work Unit\Music\Level\Lollipop\LolliPop_Moonwalk_Intro\LolliPop_Moonwalk		21173856
+	663954355	PartyAnimals_Tutorial_B_1	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Music\PartyAnimals_Tutorial_B_1_2A9C5D13.wem		\Interactive Music Hierarchy\Default Work Unit\Music\UI\End_Tutorial\Teaching_Finish\PartyAnimals_Tutorial_B_1		6615160
+

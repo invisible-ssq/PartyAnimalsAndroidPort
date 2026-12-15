@@ -1,0 +1,29 @@
+#Ãû×Ö	#Öµ						#hosted ai	#unhosted ai	#hosted ctrl	#unhosted ctrl	#ÃèÊö
+	Map	GameType	SceneCtrl	AiModule	AssetBundle_NavMesh	AssetBundle_HeightMap	AiCtrlType_HostedAi	AiCtrlType_Ai	AiCtrlType_HostedCtrl	AiCtrlType_Ctrl	# Map=ContextInterfaces.Map GameType=GlobalVariables.GameModeType
+int	string	string	string	string	string	string	string	string	string	string	#string
+											
+0	Ichiban	DeathMatchSolo	NeoAi.AiSceneController	AiModule_ichiban	graph_ichiban	heightmap_ichiban	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+1	RedOctober	DeathMatchSolo	NeoAi.AiSceneController	AiModule_submarine	graph_submarine	heightmap_submarine	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+2	Loop	DeathMatchSolo	NeoAi.AiSceneController	AiModule_subway	graph_subway	heightmap_subway	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+3	BrokenArrow	DeathMatchSolo	NeoAi.Xyb35SceneController	AiModule_brokenarrow	graph_brokenarrow	heightmap_brokenarrow	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+4	ShockWave	DeathMatchSolo	NeoAi.ShockwaveSceneController	AiModule_shockwave	graph_shockwave	heightmap_shockwave	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+5											
+6	Ichiban	DeathMatchTeamMode	NeoAi.AiSceneController	AiModule_ichiban	graph_ichiban	heightmap_ichiban	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+7	RedOctober	DeathMatchTeamMode	NeoAi.AiSceneController	AiModule_submarine	graph_submarine	heightmap_submarine	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+8	Loop	DeathMatchTeamMode	NeoAi.AiSceneController	AiModule_subway	graph_subway	heightmap_subway	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+9	BrokenArrow	DeathMatchTeamMode	NeoAi.Xyb35SceneController	AiModule_brokenarrow	graph_brokenarrow	heightmap_brokenarrow	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+10	ShockWave	DeathMatchTeamMode	NeoAi.ShockwaveSceneController	AiModule_shockwave	graph_shockwave	heightmap_shockwave	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+11											
+12	Ichiban	RoundBaseSolo	NeoAi.IchibanLsSceneController	AiModule_ichiban	graph_ichiban	heightmap_ichiban	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+13	RedOctober	RoundBaseSolo	NeoAi.AiSceneController	AiModule_submarine	graph_submarine	heightmap_submarine	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+14	BrokenArrow	RoundBaseSolo	NeoAi.Xyb35SceneController	AiModule_brokenarrow	graph_brokenarrow	heightmap_brokenarrow	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+15											
+16	Ichiban	RoundBaseTeamMode	NeoAi.IchibanLsSceneController	AiModule_ichiban	graph_ichiban	heightmap_ichiban	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+17	RedOctober	RoundBaseTeamMode	NeoAi.AiSceneController	AiModule_submarine	graph_submarine	heightmap_submarine	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+18	BrokenArrow	RoundBaseTeamMode	NeoAi.Xyb35SceneController	AiModule_brokenarrow	graph_brokenarrow	heightmap_brokenarrow	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+19											
+20	101_LollipopFactory	CaptureTheFlagTeamMode	NeoAi.CaptureFlag.CfSceneController	AiModule_101_lollipopfactory	graph_101_lollipopfactory	heightmap_101_lollipopfactory	NeoAi.CaptureFlag.CfHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.CaptureFlag.CfHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+21	102_SteamTrainRush	CaptureTheFlagTeamMode	NeoAi.CaptureFlag.SteamTrainSceneController	AiModule_102_steamtrainrush	graph_102_steamtrainrush	heightmap_102_steamtrainrush	NeoAi.CaptureFlag.CfHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.CaptureFlag.CfHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+22	103_AirportLobby	CaptureTheFlagTeamMode	NeoAi.CaptureFlag.CfSceneController	AiModule_103_airportlobby	graph_103_airportlobby	heightmap_103_airportlobby	NeoAi.CaptureFlag.CfHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.CaptureFlag.CfHostedCtrlAgent	NeoAi.ControlledPlayerAgent	
+23
+24	000_Tutorial	DeathMatchSolo	NeoAi.AiSceneController	AiModule_ichiban	graph_000_tutorial	heightmap_000_tutorial	NeoAi.DeadMatchHostedAiAgent	NeoAi.AiPlayerAgent	NeoAi.DeadMatchHostedCtrlAgent	NeoAi.ControlledPlayerAgent	

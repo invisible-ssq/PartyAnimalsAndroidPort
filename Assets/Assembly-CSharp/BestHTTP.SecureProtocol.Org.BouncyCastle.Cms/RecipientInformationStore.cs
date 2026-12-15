@@ -1,0 +1,47 @@
+using System.Collections;
+using BestHTTP.SecureProtocol.Org.BouncyCastle.Utilities;
+
+namespace BestHTTP.SecureProtocol.Org.BouncyCastle.Cms;
+
+public class RecipientInformationStore
+{
+	private readonly IList all;
+
+	private readonly IDictionary table = Platform.CreateHashtable();
+
+	public RecipientInformation this[RecipientID selector] => GetFirstRecipient(selector);
+
+	public int Count => all.Count;
+
+	public RecipientInformationStore(ICollection recipientInfos)
+	{
+		foreach (RecipientInformation recipientInfo in recipientInfos)
+		{
+			RecipientID recipientID = recipientInfo.RecipientID;
+			IList list = (IList)table[recipientID];
+			if (list == null)
+			{
+				list = (IList)(table[recipientID] = Platform.CreateArrayList(1));
+			}
+			list.Add(recipientInfo);
+		}
+		all = Platform.CreateArrayList(recipientInfos);
+	}
+
+	public RecipientInformation GetFirstRecipient(RecipientID selector)
+	{
+		IList list = (IList)table[selector];
+		return (list == null) ? null : ((RecipientInformation)list[0]);
+	}
+
+	public ICollection GetRecipients()
+	{
+		return Platform.CreateArrayList(all);
+	}
+
+	public ICollection GetRecipients(RecipientID selector)
+	{
+		IList list = (IList)table[selector];
+		return (list == null) ? Platform.CreateArrayList() : Platform.CreateArrayList(list);
+	}
+}

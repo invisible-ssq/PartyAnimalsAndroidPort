@@ -1,0 +1,10 @@
+namespace RayFire;
+
+public enum ObjectType
+{
+	Mesh = 0,
+	MeshRoot = 1,
+	NestedCluster = 4,
+	ConnectedCluster = 5,
+	Excluded = 9
+}

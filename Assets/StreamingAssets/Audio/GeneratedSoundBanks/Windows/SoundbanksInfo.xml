@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="12" SoundbankVersion="135">
+	<RootPaths>
+		<ProjectRoot>E:\Branches\Master\Unity\Unity_WwiseProject\</ProjectRoot>
+		<SourceFilesRoot>E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>E:\Branches\Master\Unity\Assets\StreamingAssets\Audio\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>E:\Branches\Master\Unity\Unity_WwiseProject\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<StreamedFiles>
+		<File Id="188094981" Language="SFX">
+			<ShortName>Music\Main_Sence.wav</ShortName>
+			<Path>SFX\Music\Main_Sence_2A9C5D13.wem</Path>
+		</File>
+		<File Id="284912375" Language="SFX">
+			<ShortName>Music\Locker_Room.wav</ShortName>
+			<Path>SFX\Music\Locker_Room_2A9C5D13.wem</Path>
+		</File>
+		<File Id="672558713" Language="SFX">
+			<ShortName>Music\Teaching.wav</ShortName>
+			<Path>SFX\Music\Teaching_2A9C5D13.wem</Path>
+		</File>
+	</StreamedFiles>
+	<MediaFilesNotInAnyBank/>
+	<SoundBanks>
+		<SoundBank Id="512551482" Language="SFX" Hash="1328307789">
+			<ObjectPath>\SoundBanks\GME\GME</ObjectPath>
+			<ShortName>GME</ShortName>
+			<Path>GME.bnk</Path>
+			<IncludedEvents>
+				<Event Id="2117145127" Name="Pause_GME_Receive" ObjectPath="\Events\GME\Pause_GME_Receive" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="4216315522" Name="Pause_GME_Send" ObjectPath="\Events\GME\Pause_GME_Send" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="1185674625" Name="Play_GME_Receive" ObjectPath="\Events\GME\Play_GME_Receive" MaxAttenuation="35.000000" DurationType="Unknown"/>
+				<Event Id="2793175796" Name="Play_GME_Send" ObjectPath="\Events\GME\Play_GME_Send" DurationType="Unknown"/>
+				<Event Id="1709888342" Name="Resume_GME_Receive" ObjectPath="\Events\GME\Resume_GME_Receive" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2806955317" Name="Resume_GME_Send" ObjectPath="\Events\GME\Resume_GME_Send" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="4154133439" Name="Stop_GME_Receive" ObjectPath="\Events\GME\Stop_GME_Receive" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2839222858" Name="Stop_GME_Send" ObjectPath="\Events\GME\Stop_GME_Send" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+			</IncludedEvents>
+		</SoundBank>
+		<SoundBank Id="1229948536" Language="SFX" Hash="1777335431">
+			<ObjectPath>\SoundBanks\Environment\Environment</ObjectPath>
+			<ShortName>Environment</ShortName>
+			<Path>Environment.bnk</Path>
+			<IncludedMemoryFiles>
+				<File Id="14484674" Language="SFX">
+					<ShortName>Missile_Launch.wav</ShortName>
+					<Path>SFX\Missile_Launch_187F7559.wem</Path>
+				</File>
+				<File Id="23042774" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Computer_Fan.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Computer_Fan_2A9C5D13.wem</Path>
+				</File>
+				<File Id="36439662" Language="SFX">
+					<ShortName>Submarine_Alarm.wav</ShortName>
+					<Path>SFX\Submarine_Alarm_02FAD268.wem</Path>
+				</File>
+				<File Id="117723558" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Industrial_Center.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Industrial_Center_8EE21B35.wem</Path>
+				</File>
+				<File Id="124416390" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Drone_Machine_Factory.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Drone_Machine_Factory_8760AA14.wem</Path>
+				</File>
+				<File Id="157565452" Language="SFX">
+					<ShortName>Rader_Loop_01.wav</ShortName>
+					<Path>SFX\Rader_Loop_01_6D014ED3.wem</Path>
+				</File>
+				<File Id="293062366" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Container_Close.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Container_Close_8EE21B35.wem</Path>
+				</File>
+				<File Id="307309728" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Industry_Brewery.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Industry_Brewery_AC831341.wem</Path>
+				</File>
+				<File Id="359197690" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Concerete_Mixer_01.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Concerete_Mixer_01_CC15A95A.wem</Path>
+				</File>
+				<File Id="406675004" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Cardbox_02.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Cardbox_02_D2293350.wem</Path>
+				</File>
+				<File Id="409759307" Language="SFX">
+					<ShortName>Submarine_Engine_Loop_01.wav</ShortName>
+					<Path>SFX\Submarine_Engine_Loop_01_79B040C5.wem</Path>
+				</File>
+				<File Id="428673300" Language="SFX">
+					<ShortName>Missile_Hatch_Open.wav</ShortName>
+					<Path>SFX\Missile_Hatch_Open_95936377.wem</Path>
+				</File>
+				<File Id="443763284" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Conveyor_Belt_Soft.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Conveyor_Belt_Soft_4046EE90.wem</Path>
+				</File>
+				<File Id="509842688" Language="SFX">
+					<ShortName>Diving_Underwater.wav</ShortName>
+					<Path>SFX\Diving_Underwater_AB163821.wem</Path>
+				</File>
+				<File Id="557889215" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Cardbox_01.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Cardbox_01_3B1FD44E.wem</Path>
+				</File>
+				<File Id="787374512" Language="SFX">
+					<ShortName>Ocean_Background_Loop_01.wav</ShortName>
+					<Path>SFX\Ocean_Background_Loop_01_66B46224.wem</Path>
+				</File>
+				<File Id="832709867" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Conveyor_Belt.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Conveyor_Belt_2A9C5D13.wem</Path>
+				</File>
+				<File Id="883704945" Language="SFX">
+					<ShortName>Missile_Launch.wav</ShortName>
+					<Path>SFX\Missile_Launch_5E70E7A8.wem</Path>
+				</File>
+				<File Id="913891818" Language="SFX">
+					<ShortName>Missile_Hatch_Close.wav</ShortName>
+					<Path>SFX\Missile_Hatch_Close_8EE21B35.wem</Path>
+				</File>
+				<File Id="976927534" Language="SFX">
+					<ShortName>Missile_Hatch_Chain.wav</ShortName>
+					<Path>SFX\Missile_Hatch_Chain_A7587F94.wem</Path>
+				</File>
+				<File Id="982309030" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Gas_Burner.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Gas_Burner_55EC04FC.wem</Path>
+				</File>
+				<File Id="1001150658" Language="SFX">
+					<ShortName>Environment\LollipopFactory\Concerete_Mixer_02.wav</ShortName>
+					<Path>SFX\Environment\LollipopFactory\Concerete_Mixer_02_4DCE17CA.wem</Path>
+				</File>
+				<File Id="1067339558" Language="SFX">
+					<ShortName>Submarine_Cruising_Loop_01.wav</ShortName>
+					<Path>SFX\Submarine_Cruising_Loop_01_B157231D.wem</Path>
+				</File>
+			</IncludedMemoryFiles>
+			<GameParameters>
+				<GameParameter Id="614507994" Name="RoundProgress" ObjectPath="\Game Parameters\Environment\RoundProgress"/>
+				<GameParameter Id="3985978407" Name="HatchRotation" ObjectPath="\Game Parameters\Environment\HatchRotation"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="1176052424" Name="Location" ObjectPath="\States\Character\Location">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Character\Location\None"/>
+						<State Id="2213237662" Name="Underwater" ObjectPath="\States\Character\Location\Underwater"/>
+						<State Id="674522502" Name="Land" ObjectPath="\States\Character\Location\Land"/>
+						<State Id="1050421051" Name="Air" ObjectPath="\States\Character\Location\Air"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="3985978407" Name="HatchRotation" ObjectPath="\Switches\Environment\RedOctober\HatchRotation">
+					<Switches>
+						<Switch Id="2510516222" Name="Full" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Full"/>
+						<Switch Id="3633416822" Name="Half" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Half"/>
+						<Switch Id="626916951" Name="Quarter" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Quarter"/>
+						<Switch Id="766521211" Name="Zero" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Zero"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="1355168291" Language="SFX" Hash="4107361978">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<GameParameters>
+				<GameParameter Id="988953028" Name="SFXVolume" ObjectPath="\Game Parameters\UI\User Control\SFXVolume"/>
+				<GameParameter Id="2346531308" Name="MusicVolume" ObjectPath="\Game Parameters\UI\User Control\MusicVolume"/>
+				<GameParameter Id="2918011349" Name="MasterVolume" ObjectPath="\Game Parameters\UI\User Control\MasterVolume"/>
+			</GameParameters>
+		</SoundBank>
+		<SoundBank Id="1381315342" Language="SFX" Hash="3256929629">
+			<ObjectPath>\SoundBanks\Default Work Unit\Events</ObjectPath>
+			<ShortName>Events</ShortName>
+			<Path>Events.bnk</Path>
+			<IncludedEvents>
+				<Event Id="2201264772" Name="AMB_Volume_Press" ObjectPath="\Events\UI\AMB_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="819489273" Name="AMB_Volume_Relase" ObjectPath="\Events\UI\AMB_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2989282553" Name="End_Loading" ObjectPath="\Events\Music\UI\End_Loading" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2982686905" Name="End_Tutorial" ObjectPath="\Events\Music\UI\End_Tutorial" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+						<ActionSetStateEntry Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3325176822" Name="Enter_BrokenArrow" ObjectPath="\Events\Music\Level\Enter_BrokenArrow" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<ActionSetStateEntry Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2589466450" Name="Level_BrokenArrow" ObjectPath="\States\Music\Music_Level\Level_BrokenArrow"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="4265538557" Name="Enter_Hall" ObjectPath="\Events\Music\UI\Enter_Hall" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+						<ActionSetStateEntry Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2122176292" Name="Enter_Ichiban" ObjectPath="\Events\Music\Level\Enter_Ichiban" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<ActionSetStateEntry Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2874250752" Name="Level_Ichiban" ObjectPath="\States\Music\Music_Level\Level_Ichiban"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3355033588" Name="Enter_Lobby" ObjectPath="\Events\Music\UI\Enter_Lobby" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="290285391" Name="Lobby" ObjectPath="\States\Music\Music_UI\Lobby"/>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2701037393" Name="Enter_Lollipop" ObjectPath="\Events\Music\Level\Enter_Lollipop" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<ActionSetStateEntry Id="1380068501" Name="Level_Lollipop" ObjectPath="\States\Music\Music_Level\Level_Lollipop"/>
+						<ActionSetStateEntry Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3509481759" Name="Enter_RedOctober" ObjectPath="\Events\Music\Level\Enter_RedOctober" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<ActionSetStateEntry Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+						<ActionSetStateEntry Id="2198045787" Name="Level_RedOctober" ObjectPath="\States\Music\Music_Level\Level_RedOctober"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2409810141" Name="Enter_Room" ObjectPath="\Events\Music\UI\Enter_Room" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<ActionSetStateEntry Id="2077253480" Name="Room" ObjectPath="\States\Music\Music_UI\Room"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2909621556" Name="Master_Volume_Press" ObjectPath="\Events\UI\Master_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2628144521" Name="Master_Volume_Relase" ObjectPath="\Events\UI\Master_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3050908099" Name="Music_Volume_Press" ObjectPath="\Events\UI\Music_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1155719788" Name="Music_Volume_Relase" ObjectPath="\Events\UI\Music_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="664118765" Name="Play_Amb_Ocean" ObjectPath="\Events\Environment\RedOctober\Play_Amb_Ocean" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="509842688" Language="SFX">
+							<ShortName>Diving_Underwater.wav</ShortName>
+							<Path>SFX\Diving_Underwater_AB163821.wem</Path>
+						</File>
+						<File Id="787374512" Language="SFX">
+							<ShortName>Ocean_Background_Loop_01.wav</ShortName>
+							<Path>SFX\Ocean_Background_Loop_01_66B46224.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+					<DefaultSwitchValue>{5A9FE5AF-41A2-40E8-AA9D-4DA078099042}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{37DF8212-2123-4454-946E-3D00BED3056F}">
+							<Media>
+								<File Id="509842688"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{F919EC84-9FC6-4A06-91E4-2363011A692E}">
+							<Media>
+								<File Id="787374512"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="3432452443" Name="Play_CarBox" ObjectPath="\Events\Environment\LollipopFactory\Play_CarBox" MaxAttenuation="20.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="406675004" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Cardbox_02.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Cardbox_02_D2293350.wem</Path>
+						</File>
+						<File Id="557889215" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Cardbox_01.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Cardbox_01_3B1FD44E.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1984956505" Name="Play_Computer" ObjectPath="\Events\Environment\LollipopFactory\Play_Computer" MaxAttenuation="20.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="23042774" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Computer_Fan.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Computer_Fan_2A9C5D13.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="4090109917" Name="Play_Concrete_Mixer" ObjectPath="\Events\Environment\LollipopFactory\Play_Concrete_Mixer" MaxAttenuation="20.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="359197690" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Concerete_Mixer_01.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Concerete_Mixer_01_CC15A95A.wem</Path>
+						</File>
+						<File Id="1001150658" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Concerete_Mixer_02.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Concerete_Mixer_02_4DCE17CA.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3177644737" Name="Play_ContainerClose" ObjectPath="\Events\Environment\LollipopFactory\Play_ContainerClose" MaxAttenuation="10.000000" DurationType="OneShot" DurationMin="1.258662" DurationMax="1.258662">
+					<ExcludedMemoryFiles>
+						<File Id="293062366" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Container_Close.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Container_Close_8EE21B35.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="549271502" Name="Play_ConveyorBelt" ObjectPath="\Events\Environment\LollipopFactory\Play_ConveyorBelt" MaxAttenuation="20.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="832709867" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Conveyor_Belt.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Conveyor_Belt_2A9C5D13.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2074044920" Name="Play_Emt_Missile_Fire" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Missile_Fire" MaxAttenuation="35.000000" DurationType="OneShot" DurationMin="1.416642" DurationMax="1.416642">
+					<ExcludedMemoryFiles>
+						<File Id="14484674" Language="SFX">
+							<ShortName>Missile_Launch.wav</ShortName>
+							<Path>SFX\Missile_Launch_187F7559.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3022229095" Name="Play_Emt_Missile_Hatch_Close" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Missile_Hatch_Close" DurationType="OneShot" DurationMin="0.000000" DurationMax="4.234583">
+					<ExcludedMemoryFiles>
+						<File Id="913891818" Language="SFX">
+							<ShortName>Missile_Hatch_Close.wav</ShortName>
+							<Path>SFX\Missile_Hatch_Close_8EE21B35.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+					<DefaultSwitchValue>{1C0D8EBC-0C62-494D-93D2-32829D808D26}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{1C0D8EBC-0C62-494D-93D2-32829D808D26}">
+							<Media>
+								<File Id="913891818"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="1356291857" Name="Play_Emt_Missile_Hatch_Open" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Missile_Hatch_Open" DurationType="Mixed" DurationMin="0.000000" DurationMax="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="428673300" Language="SFX">
+							<ShortName>Missile_Hatch_Open.wav</ShortName>
+							<Path>SFX\Missile_Hatch_Open_95936377.wem</Path>
+						</File>
+						<File Id="976927534" Language="SFX">
+							<ShortName>Missile_Hatch_Chain.wav</ShortName>
+							<Path>SFX\Missile_Hatch_Chain_A7587F94.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+					<DefaultSwitchValue>{A4ACAA7E-2463-4FE7-BEE7-DDCD5F08B675}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{A4ACAA7E-2463-4FE7-BEE7-DDCD5F08B675}">
+							<Media>
+								<File Id="428673300"/>
+								<File Id="976927534"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2864239573" Name="Play_Emt_Missile_Launch" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Missile_Launch" MaxAttenuation="35.000000" DurationType="OneShot" DurationMin="11.643023" DurationMax="11.643023">
+					<ExcludedMemoryFiles>
+						<File Id="883704945" Language="SFX">
+							<ShortName>Missile_Launch.wav</ShortName>
+							<Path>SFX\Missile_Launch_5E70E7A8.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1402762132" Name="Play_Emt_Missile_Steam" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Missile_Steam" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="1461653335" Name="Play_Emt_Submarine_Alarm" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Submarine_Alarm" MaxAttenuation="35.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="36439662" Language="SFX">
+							<ShortName>Submarine_Alarm.wav</ShortName>
+							<Path>SFX\Submarine_Alarm_02FAD268.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3690140676" Name="Play_Emt_Submarine_Cruising" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Submarine_Cruising" MaxAttenuation="30.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="409759307" Language="SFX">
+							<ShortName>Submarine_Engine_Loop_01.wav</ShortName>
+							<Path>SFX\Submarine_Engine_Loop_01_79B040C5.wem</Path>
+						</File>
+						<File Id="1067339558" Language="SFX">
+							<ShortName>Submarine_Cruising_Loop_01.wav</ShortName>
+							<Path>SFX\Submarine_Cruising_Loop_01_B157231D.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1369861468" Name="Play_Emt_Submarine_Radar" ObjectPath="\Events\Environment\RedOctober\Play_Emt_Submarine_Radar" MaxAttenuation="30.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="157565452" Language="SFX">
+							<ShortName>Rader_Loop_01.wav</ShortName>
+							<Path>SFX\Rader_Loop_01_6D014ED3.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3485973930" Name="Play_Gas_Burner" ObjectPath="\Events\Environment\LollipopFactory\Play_Gas_Burner" MaxAttenuation="20.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="982309030" Language="SFX">
+							<ShortName>Environment\LollipopFactory\Gas_Burner.wav</ShortName>
+							<Path>SFX\Environment\LollipopFactory\Gas_Burner_55EC04FC.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2932040671" Name="Play_Music" ObjectPath="\Events\Music\Play_Music" DurationType="Infinite">
+					<ReferencedStreamedFiles>
+						<File Id="188094981" Language="SFX">
+							<ShortName>Music\Main_Sence.wav</ShortName>
+							<Path>SFX\Music\Main_Sence_2A9C5D13.wem</Path>
+						</File>
+						<File Id="284912375" Language="SFX">
+							<ShortName>Music\Locker_Room.wav</ShortName>
+							<Path>SFX\Music\Locker_Room_2A9C5D13.wem</Path>
+						</File>
+						<File Id="672558713" Language="SFX">
+							<ShortName>Music\Teaching.wav</ShortName>
+							<Path>SFX\Music\Teaching_2A9C5D13.wem</Path>
+						</File>
+					</ReferencedStreamedFiles>
+					<ExcludedMemoryFiles>
+						<File Id="199945676" Language="SFX">
+							<ShortName>Music\LolliPop_Moonwalk.wav</ShortName>
+							<Path>SFX\Music\LolliPop_Moonwalk_2A9C5D13.wem</Path>
+						</File>
+						<File Id="663954355" Language="SFX">
+							<ShortName>Music\PartyAnimals_Tutorial_B_1.wav</ShortName>
+							<Path>SFX\Music\PartyAnimals_Tutorial_B_1_2A9C5D13.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2E1464DD-635A-4EC7-8034-6EC6FBF185A6}">
+							<Children>
+								<SwitchContainer SwitchValue="{2FBAC601-2C63-44E8-83D6-A40C85EEDFF2}">
+									<Media>
+										<File Id="188094981"/>
+									</Media>
+								</SwitchContainer>
+								<SwitchContainer SwitchValue="{822BE727-673C-4661-BAFB-FBBE86F25F95}">
+									<Media>
+										<File Id="663954355"/>
+									</Media>
+								</SwitchContainer>
+								<SwitchContainer SwitchValue="{58BA4471-09B9-49E2-A894-CC0FAFEA7A7D}">
+									<Media>
+										<File Id="672558713"/>
+									</Media>
+								</SwitchContainer>
+								<SwitchContainer SwitchValue="{21D86B06-3DFA-4C5D-8341-AFD0698CEF41}">
+									<Media>
+										<File Id="284912375"/>
+									</Media>
+								</SwitchContainer>
+								<SwitchContainer SwitchValue="{01BE249D-9E5A-4B3E-AECA-A4950C0EEBC9}">
+									<Media>
+										<File Id="188094981"/>
+									</Media>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{DDE641A7-CE64-415C-AB44-C5A562970454}">
+							<Children>
+								<SwitchContainer SwitchValue="{95DCCEF7-530C-47F0-A2A6-6900519B0F2C}">
+									<Media>
+										<File Id="199945676"/>
+									</Media>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music\None"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3038789574" Name="Play_Rock_Drag" ObjectPath="\Events\Old\Test\Play_Rock_Drag" MaxAttenuation="35.000000" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="395989955" Language="SFX">
+							<ShortName>Rock_Slide_04_10.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_10_8EE21B35.wem</Path>
+						</File>
+						<File Id="438187346" Language="SFX">
+							<ShortName>Rock_Slide_04_08.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_08_8EE21B35.wem</Path>
+						</File>
+						<File Id="701548736" Language="SFX">
+							<ShortName>Rock_Slide_04_11.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_11_8EE21B35.wem</Path>
+						</File>
+						<File Id="747858299" Language="SFX">
+							<ShortName>Rock_Slide_02.wav</ShortName>
+							<Path>SFX\Rock_Slide_02_048449D3.wem</Path>
+						</File>
+						<File Id="811612638" Language="SFX">
+							<ShortName>Rock_Slide_04_09.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_09_8EE21B35.wem</Path>
+						</File>
+						<File Id="814607030" Language="SFX">
+							<ShortName>Rock_Slide_04.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_0B1EFB1A.wem</Path>
+						</File>
+						<File Id="892925206" Language="SFX">
+							<ShortName>Rock_Slide_04_12.wav</ShortName>
+							<Path>SFX\Rock_Slide_04_12_8EE21B35.wem</Path>
+						</File>
+						<File Id="967382718" Language="SFX">
+							<ShortName>Rock_Slide_01.wav</ShortName>
+							<Path>SFX\Rock_Slide_01_7C423CED.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1435751831" Name="Play_Rock_Hit" ObjectPath="\Events\Old\Test\Play_Rock_Hit" DurationType="OneShot" DurationMin="0.145986" DurationMax="0.657052">
+					<ExcludedMemoryFiles>
+						<File Id="41013871" Language="SFX">
+							<ShortName>SFX\07.wav</ShortName>
+							<Path>SFX\SFX\07_8EE21B35.wem</Path>
+						</File>
+						<File Id="112813973" Language="SFX">
+							<ShortName>SFX\04.wav</ShortName>
+							<Path>SFX\SFX\04_8EE21B35.wem</Path>
+						</File>
+						<File Id="346659678" Language="SFX">
+							<ShortName>SFX\02.wav</ShortName>
+							<Path>SFX\SFX\02_8EE21B35.wem</Path>
+						</File>
+						<File Id="423335435" Language="SFX">
+							<ShortName>SFX\10.wav</ShortName>
+							<Path>SFX\SFX\10_8EE21B35.wem</Path>
+						</File>
+						<File Id="537436809" Language="SFX">
+							<ShortName>SFX\08.wav</ShortName>
+							<Path>SFX\SFX\08_8EE21B35.wem</Path>
+						</File>
+						<File Id="546948219" Language="SFX">
+							<ShortName>SFX\01.wav</ShortName>
+							<Path>SFX\SFX\01_B05EB4B9.wem</Path>
+						</File>
+						<File Id="664387582" Language="SFX">
+							<ShortName>SFX\03.wav</ShortName>
+							<Path>SFX\SFX\03_8EE21B35.wem</Path>
+						</File>
+						<File Id="670792849" Language="SFX">
+							<ShortName>SFX\09.wav</ShortName>
+							<Path>SFX\SFX\09_8EE21B35.wem</Path>
+						</File>
+						<File Id="713664566" Language="SFX">
+							<ShortName>SFX\06.wav</ShortName>
+							<Path>SFX\SFX\06_8EE21B35.wem</Path>
+						</File>
+						<File Id="943739289" Language="SFX">
+							<ShortName>SFX\05.wav</ShortName>
+							<Path>SFX\SFX\05_8EE21B35.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1910159950" Name="Role_Volume_Press" ObjectPath="\Events\UI\Role_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1863177315" Name="Role_Volume_Relase" ObjectPath="\Events\UI\Role_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="3386221931" Name="SFX_Volume_Press" ObjectPath="\Events\UI\SFX_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="1771792308" Name="SFX_Volume_Relase" ObjectPath="\Events\UI\SFX_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2121671782" Name="Start_Loading" ObjectPath="\Events\Music\UI\Start_Loading" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="3053630529" Name="True" ObjectPath="\States\Music\IsLoading\True"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3991473304" Name="Start_Tutorial" ObjectPath="\Events\Music\UI\Start_Tutorial" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000">
+					<ActionSetState>
+						<ActionSetStateEntry Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<ActionSetStateEntry Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False"/>
+						<ActionSetStateEntry Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+						<ActionSetStateEntry Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3987009443" Name="Stop_Amb_Ocean" ObjectPath="\Events\Environment\RedOctober\Stop_Amb_Ocean" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2828764787" Name="Stop_Computer" ObjectPath="\Events\Environment\LollipopFactory\Stop_Computer" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2514254079" Name="Stop_Concrete_Mixer" ObjectPath="\Events\Environment\LollipopFactory\Stop_Concrete_Mixer" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2503611431" Name="Stop_ContainerClose" ObjectPath="\Events\Environment\LollipopFactory\Stop_ContainerClose" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="446284512" Name="Stop_ConveyorBelt" ObjectPath="\Events\Environment\LollipopFactory\Stop_ConveyorBelt" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="1347749126" Name="Stop_Emt_Missile_Fire" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Missile_Fire" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="3065709117" Name="Stop_Emt_Missile_Hatch_Close" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Missile_Hatch_Close" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="487709399" Name="Stop_Emt_Missile_Hatch_Open" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Missile_Hatch_Open" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2354298163" Name="Stop_Emt_Missile_Launch" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Missile_Launch" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="2610068306" Name="Stop_Emt_Missile_Steam" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Missile_Steam" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="1089426741" Name="Stop_Emt_Submarine_Alarm" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Submarine_Alarm" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="3317487022" Name="Stop_Emt_Submarine_Cruising" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Submarine_Cruising" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="1579602670" Name="Stop_Emt_Submarine_Radar" ObjectPath="\Events\Environment\RedOctober\Stop_Emt_Submarine_Radar" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="370056996" Name="Stop_Gas_Burner" ObjectPath="\Events\Environment\LollipopFactory\Stop_Gas_Burner" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
+				<Event Id="3754588228" Name="UI_Volume_Press" ObjectPath="\Events\UI\UI_Volume_Press" DurationType="Infinite">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+				<Event Id="2540281529" Name="UI_Volume_Relase" ObjectPath="\Events\UI\UI_Volume_Relase" DurationType="OneShot" DurationMin="0.209284" DurationMax="0.209284">
+					<ExcludedMemoryFiles>
+						<File Id="106185329" Language="SFX">
+							<ShortName>UI\test.wav</ShortName>
+							<Path>SFX\UI\test_4691FCA7.wem</Path>
+						</File>
+					</ExcludedMemoryFiles>
+				</Event>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="614507994" Name="RoundProgress" ObjectPath="\Game Parameters\Environment\RoundProgress"/>
+				<GameParameter Id="988953028" Name="SFXVolume" ObjectPath="\Game Parameters\UI\User Control\SFXVolume"/>
+				<GameParameter Id="2346531308" Name="MusicVolume" ObjectPath="\Game Parameters\UI\User Control\MusicVolume"/>
+				<GameParameter Id="2918011349" Name="MasterVolume" ObjectPath="\Game Parameters\UI\User Control\MasterVolume"/>
+				<GameParameter Id="3519441192" Name="Velocity" ObjectPath="\Game Parameters\Old\Velocity"/>
+				<GameParameter Id="3985978407" Name="HatchRotation" ObjectPath="\Game Parameters\Environment\HatchRotation"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="290285391" Name="Lobby" ObjectPath="\States\Music\Music_UI\Lobby">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="1176052424" Name="Location" ObjectPath="\States\Character\Location">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Character\Location\None"/>
+						<State Id="2213237662" Name="Underwater" ObjectPath="\States\Character\Location\Underwater"/>
+						<State Id="674522502" Name="Land" ObjectPath="\States\Character\Location\Land"/>
+						<State Id="1050421051" Name="Air" ObjectPath="\States\Character\Location\Air"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1380068501" Name="Level_Lollipop" ObjectPath="\States\Music\Music_Level\Level_Lollipop">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2077253480" Name="Room" ObjectPath="\States\Music\Music_UI\Room">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music_Level">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<State Id="1380068501" Name="Level_Lollipop" ObjectPath="\States\Music\Music_Level\Level_Lollipop"/>
+						<State Id="2198045787" Name="Level_RedOctober" ObjectPath="\States\Music\Music_Level\Level_RedOctober"/>
+						<State Id="2874250752" Name="Level_Ichiban" ObjectPath="\States\Music\Music_Level\Level_Ichiban"/>
+						<State Id="2589466450" Name="Level_BrokenArrow" ObjectPath="\States\Music\Music_Level\Level_BrokenArrow"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2198045787" Name="Level_RedOctober" ObjectPath="\States\Music\Music_Level\Level_RedOctober">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2452206122" Name="False" ObjectPath="\States\Music\IsLoading\False">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2589466450" Name="Level_BrokenArrow" ObjectPath="\States\Music\Music_Level\Level_BrokenArrow">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2874250752" Name="Level_Ichiban" ObjectPath="\States\Music\Music_Level\Level_Ichiban">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music_UI">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<State Id="290285391" Name="Lobby" ObjectPath="\States\Music\Music_UI\Lobby"/>
+						<State Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall"/>
+						<State Id="4186867365" Name="StartTutorial" ObjectPath="\States\Music\Music_UI\StartTutorial"/>
+						<State Id="2907714354" Name="EndTutorial" ObjectPath="\States\Music\Music_UI\EndTutorial"/>
+						<State Id="2077253480" Name="Room" ObjectPath="\States\Music\Music_UI\Room"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3053630529" Name="True" ObjectPath="\States\Music\IsLoading\True">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="3991942870" Name="Music" ObjectPath="\States\Music\Music">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music\None"/>
+						<State Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+						<State Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="3985978407" Name="HatchRotation" ObjectPath="\Switches\Environment\RedOctober\HatchRotation">
+					<Switches>
+						<Switch Id="2510516222" Name="Full" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Full"/>
+						<Switch Id="3633416822" Name="Half" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Half"/>
+						<Switch Id="626916951" Name="Quarter" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Quarter"/>
+						<Switch Id="766521211" Name="Zero" ObjectPath="\Switches\Environment\RedOctober\HatchRotation\Zero"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="1551306167" Language="SFX" Hash="3775984540">
+			<ObjectPath>\SoundBanks\UI\UI</ObjectPath>
+			<ShortName>UI</ShortName>
+			<Path>UI.bnk</Path>
+			<IncludedMemoryFiles>
+				<File Id="106185329" Language="SFX">
+					<ShortName>UI\test.wav</ShortName>
+					<Path>SFX\UI\test_4691FCA7.wem</Path>
+				</File>
+			</IncludedMemoryFiles>
+			<GameParameters>
+				<GameParameter Id="988953028" Name="SFXVolume" ObjectPath="\Game Parameters\UI\User Control\SFXVolume"/>
+				<GameParameter Id="2346531308" Name="MusicVolume" ObjectPath="\Game Parameters\UI\User Control\MusicVolume"/>
+				<GameParameter Id="2918011349" Name="MasterVolume" ObjectPath="\Game Parameters\UI\User Control\MasterVolume"/>
+			</GameParameters>
+		</SoundBank>
+		<SoundBank Id="3157003241" Language="SFX" Hash="1510556976">
+			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
+			<ShortName>Test</ShortName>
+			<Path>Test.bnk</Path>
+			<IncludedMemoryFiles>
+				<File Id="41013871" Language="SFX">
+					<ShortName>SFX\07.wav</ShortName>
+					<Path>SFX\SFX\07_8EE21B35.wem</Path>
+				</File>
+				<File Id="112813973" Language="SFX">
+					<ShortName>SFX\04.wav</ShortName>
+					<Path>SFX\SFX\04_8EE21B35.wem</Path>
+				</File>
+				<File Id="346659678" Language="SFX">
+					<ShortName>SFX\02.wav</ShortName>
+					<Path>SFX\SFX\02_8EE21B35.wem</Path>
+				</File>
+				<File Id="395989955" Language="SFX">
+					<ShortName>Rock_Slide_04_10.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_10_8EE21B35.wem</Path>
+				</File>
+				<File Id="423335435" Language="SFX">
+					<ShortName>SFX\10.wav</ShortName>
+					<Path>SFX\SFX\10_8EE21B35.wem</Path>
+				</File>
+				<File Id="438187346" Language="SFX">
+					<ShortName>Rock_Slide_04_08.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_08_8EE21B35.wem</Path>
+				</File>
+				<File Id="537436809" Language="SFX">
+					<ShortName>SFX\08.wav</ShortName>
+					<Path>SFX\SFX\08_8EE21B35.wem</Path>
+				</File>
+				<File Id="546948219" Language="SFX">
+					<ShortName>SFX\01.wav</ShortName>
+					<Path>SFX\SFX\01_B05EB4B9.wem</Path>
+				</File>
+				<File Id="664387582" Language="SFX">
+					<ShortName>SFX\03.wav</ShortName>
+					<Path>SFX\SFX\03_8EE21B35.wem</Path>
+				</File>
+				<File Id="670792849" Language="SFX">
+					<ShortName>SFX\09.wav</ShortName>
+					<Path>SFX\SFX\09_8EE21B35.wem</Path>
+				</File>
+				<File Id="701548736" Language="SFX">
+					<ShortName>Rock_Slide_04_11.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_11_8EE21B35.wem</Path>
+				</File>
+				<File Id="713664566" Language="SFX">
+					<ShortName>SFX\06.wav</ShortName>
+					<Path>SFX\SFX\06_8EE21B35.wem</Path>
+				</File>
+				<File Id="747858299" Language="SFX">
+					<ShortName>Rock_Slide_02.wav</ShortName>
+					<Path>SFX\Rock_Slide_02_048449D3.wem</Path>
+				</File>
+				<File Id="811612638" Language="SFX">
+					<ShortName>Rock_Slide_04_09.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_09_8EE21B35.wem</Path>
+				</File>
+				<File Id="814607030" Language="SFX">
+					<ShortName>Rock_Slide_04.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_0B1EFB1A.wem</Path>
+				</File>
+				<File Id="892925206" Language="SFX">
+					<ShortName>Rock_Slide_04_12.wav</ShortName>
+					<Path>SFX\Rock_Slide_04_12_8EE21B35.wem</Path>
+				</File>
+				<File Id="943739289" Language="SFX">
+					<ShortName>SFX\05.wav</ShortName>
+					<Path>SFX\SFX\05_8EE21B35.wem</Path>
+				</File>
+				<File Id="967382718" Language="SFX">
+					<ShortName>Rock_Slide_01.wav</ShortName>
+					<Path>SFX\Rock_Slide_01_7C423CED.wem</Path>
+				</File>
+			</IncludedMemoryFiles>
+			<GameParameters>
+				<GameParameter Id="3519441192" Name="Velocity" ObjectPath="\Game Parameters\Old\Velocity"/>
+			</GameParameters>
+		</SoundBank>
+		<SoundBank Id="3991942870" Language="SFX" Hash="1809984491">
+			<ObjectPath>\SoundBanks\Music\Music</ObjectPath>
+			<ShortName>Music</ShortName>
+			<Path>Music.bnk</Path>
+			<IncludedMemoryFiles>
+				<File Id="199945676" Language="SFX">
+					<ShortName>Music\LolliPop_Moonwalk.wav</ShortName>
+					<Path>SFX\Music\LolliPop_Moonwalk_2A9C5D13.wem</Path>
+				</File>
+				<File Id="663954355" Language="SFX">
+					<ShortName>Music\PartyAnimals_Tutorial_B_1.wav</ShortName>
+					<Path>SFX\Music\PartyAnimals_Tutorial_B_1_2A9C5D13.wem</Path>
+				</File>
+			</IncludedMemoryFiles>
+			<StateGroups>
+				<StateGroup Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music_Level">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music_Level\None"/>
+						<State Id="1380068501" Name="Level_Lollipop" ObjectPath="\States\Music\Music_Level\Level_Lollipop"/>
+						<State Id="2198045787" Name="Level_RedOctober" ObjectPath="\States\Music\Music_Level\Level_RedOctober"/>
+						<State Id="2874250752" Name="Level_Ichiban" ObjectPath="\States\Music\Music_Level\Level_Ichiban"/>
+						<State Id="2589466450" Name="Level_BrokenArrow" ObjectPath="\States\Music\Music_Level\Level_BrokenArrow"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music_UI">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music_UI\None"/>
+						<State Id="290285391" Name="Lobby" ObjectPath="\States\Music\Music_UI\Lobby"/>
+						<State Id="3633416828" Name="Hall" ObjectPath="\States\Music\Music_UI\Hall"/>
+						<State Id="4186867365" Name="StartTutorial" ObjectPath="\States\Music\Music_UI\StartTutorial"/>
+						<State Id="2907714354" Name="EndTutorial" ObjectPath="\States\Music\Music_UI\EndTutorial"/>
+						<State Id="2077253480" Name="Room" ObjectPath="\States\Music\Music_UI\Room"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3991942870" Name="Music" ObjectPath="\States\Music\Music">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Music\Music\None"/>
+						<State Id="2963319199" Name="Music_UI" ObjectPath="\States\Music\Music\Music_UI"/>
+						<State Id="2177735725" Name="Music_Level" ObjectPath="\States\Music\Music\Music_Level"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

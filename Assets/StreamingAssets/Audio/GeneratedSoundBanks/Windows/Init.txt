@@ -1,0 +1,74 @@
+Switch Group	ID	Name			Wwise Object Path	Notes
+	1545393100	SeaLevel			\Environment\RedOctober\SeaLevel	
+	3985978407	HatchRotation			\Environment\RedOctober\HatchRotation	
+
+Switch	ID	Name	Switch Group			Notes
+	545371365	Low	SeaLevel			
+	1182670505	Mid	SeaLevel			
+	3550808449	High	SeaLevel			
+	3677122663	Over	SeaLevel			
+	626916951	Quarter	HatchRotation			
+	766521211	Zero	HatchRotation			
+	2510516222	Full	HatchRotation			
+	3633416822	Half	HatchRotation			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	1176052424	Location			\Character\Location	
+	2177735725	Music_Level			\Music\Music_Level	
+	2963319199	Music_UI			\Music\Music_UI	
+	3948404535	IsLoading			\Music\IsLoading	
+	3991942870	Music			\Music\Music	
+
+State	ID	Name	State Group			Notes
+	674522502	Land	Location			
+	748895195	None	Location			
+	1050421051	Air	Location			
+	2213237662	Underwater	Location			
+	748895195	None	Music_Level			
+	1380068501	Level_Lollipop	Music_Level			
+	2198045787	Level_RedOctober	Music_Level			
+	2589466450	Level_BrokenArrow	Music_Level			
+	2874250752	Level_Ichiban	Music_Level			
+	290285391	Lobby	Music_UI			
+	748895195	None	Music_UI			
+	2077253480	Room	Music_UI			
+	2907714354	EndTutorial	Music_UI			
+	3633416828	Hall	Music_UI			
+	4186867365	StartTutorial	Music_UI			
+	748895195	None	IsLoading			
+	2452206122	False	IsLoading			
+	3053630529	True	IsLoading			
+	748895195	None	Music			
+	2177735725	Music_Level	Music			
+	2963319199	Music_UI	Music			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	988953028	SFXVolume			\UI\User Control\SFXVolume	
+	2346531308	MusicVolume			\UI\User Control\MusicVolume	
+	2918011349	MasterVolume			\UI\User Control\MasterVolume	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	85412153	Ambience			\Default Work Unit\Master Audio Bus\Master\Environment\Ambience	
+	393239870	SFX			\Default Work Unit\Master Audio Bus\Master\SFX	
+	805203703	Master Secondary Bus			\Default Work Unit\Master Secondary Bus	
+	848784594	Music_Interface			\Default Work Unit\Master Audio Bus\Master\Music\Music_Interface	
+	1229948536	Environment			\Default Work Unit\Master Audio Bus\Master\Environment	
+	1551306167	UI			\Default Work Unit\Master Audio Bus\Master\UI	
+	1714488524	Receive Audio Bus			\Default Work Unit\Master Audio Bus\Receive Audio Bus	
+	2186578306	Music_InGame			\Default Work Unit\Master Audio Bus\Master\Music\Music_InGame	
+	2265867795	Send Audio Bus			\Default Work Unit\Master Audio Bus\Send Audio Bus	
+	2802899749	Emitter			\Default Work Unit\Master Audio Bus\Master\Environment\Emitter	
+	3170124113	Voice			\Default Work Unit\Master Audio Bus\Master\Voice	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	3991942870	Music			\Default Work Unit\Master Audio Bus\Master\Music	
+	4056684167	Master			\Default Work Unit\Master Audio Bus\Master	
+	4084199202	SFX Audio Bus			\Default Work Unit\Master Audio Bus\SFX Audio Bus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	247768985	Tencent_GME_Session_(Custom)	Tencent GME Session			
+	764899767	Tencent_GME_Send_(Custom)	Tencent GME Send			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

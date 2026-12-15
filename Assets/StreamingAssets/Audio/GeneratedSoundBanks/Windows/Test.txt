@@ -1,0 +1,20 @@
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	41013871	07	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\07_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\07		30878
+	112813973	04	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\04_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\04		53078
+	346659678	02	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\02_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\02		37552
+	395989955	Rock_Slide_04_10	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_10_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_03\Rock_Slide_04_10		52886
+	423335435	10	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\10_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\10		12972
+	438187346	Rock_Slide_04_08	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_08_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_03\Rock_Slide_04_08		25032
+	537436809	08	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\08_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\08		46730
+	546948219	01	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\01_B05EB4B9.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\01		4616
+	664387582	03	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\03_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\03		41248
+	670792849	09	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\09_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\09		58048
+	701548736	Rock_Slide_04_11	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_11_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_03\Rock_Slide_04_11		72416
+	713664566	06	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\06_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\06		54144
+	747858299	Rock_Slide_02	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_02_048449D3.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_02		119584
+	811612638	Rock_Slide_04_09	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_09_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_03\Rock_Slide_04_09		33774
+	814607030	Rock_Slide_04	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_0B1EFB1A.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_04		198570
+	892925206	Rock_Slide_04_12	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_04_12_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_03\Rock_Slide_04_12		34468
+	943739289	05	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\SFX\05_8EE21B35.wem		\Actor-Mixer Hierarchy\Old\Rock_Hit\05		48140
+	967382718	Rock_Slide_01	E:\Branches\Master\Unity\Unity_WwiseProject\.cache\Windows\SFX\Rock_Slide_01_7C423CED.wem		\Actor-Mixer Hierarchy\Old\Rock_Slide_02\Rock_Slide_01		224136
+

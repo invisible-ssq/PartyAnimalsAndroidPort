@@ -1,0 +1,19 @@
+﻿#名字	值	
+ShortCode	Name	GetWay	SoloNum	Team1Num	Team2Num
+string	string	int	int	int	int
+
+102	Underbite	0	9	1	1
+104	Nemo	0	9	1	1
+105	Karatan	0	9	1	1
+106	Macchiato	0	9	1	1
+107	Kato	0	9	1	1
+108	Kiko	0	9	1	1
+110	Carrot	0	12	1	1
+112	Otter	0	9	1	1
+113	Furry	0	9	1	1
+114	Crocodile	0	9	1	1
+117	Unicorn3	0	9	1	1
+118	Tiger	0	9	1	1
+119	Bacon	0	1	1	1
+120	Gorilla	0	1	1	1
+121	Godzilla	0	1	1	1

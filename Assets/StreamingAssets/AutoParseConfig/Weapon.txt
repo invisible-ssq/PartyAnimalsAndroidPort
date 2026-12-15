@@ -1,0 +1,16 @@
+#名字	值	描述
+WeaponType	Asset Bundle Name	Game Object Name
+string	string	string
+		
+Hammer	weapon	Hammer
+Racket	weapon	racket
+Shovel	weapon	Shovel
+Bat	weapon	Bat
+Nunchucks	weapon	Nunchucks
+Taser	weapon	Taser
+Plunger	weapon	Plunger
+Bomb	weapon	Bomb
+CrossbowPlunger	weapon	CrossbowPlunger
+CrossbowHammer	weapon	CrossbowHammer
+FreezingGun	weapon	FreezingGun
+EnergyDrink	weapon	EnergyDrink

@@ -1,0 +1,24 @@
+Event	ID	Name			Wwise Object Path	Notes
+	490384923	PlayFoot			\Test Work Unit\PlayFoot	
+	1200880041	PlayDrag			\Test Work Unit\PlayDrag	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	4034326400	ImpactMaterial			\Test Work Unit\ImpactMaterial	
+
+Switch	ID	Name	Switch Group			Notes
+	2144363834	Rock	ImpactMaterial			
+	2473969246	Metal	ImpactMaterial			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2470328564	Intensity			\Test Work Unit\Intensity	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	85306748	03	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\03_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\03		24080
+	94820843	06	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\06_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\06		16504
+	158649331	Drag_01	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\Drag_01_D79FB2B7.wem		\Actor-Mixer Hierarchy\Test Work Unit\Drag\Drag_01		3175264
+	173698791	04	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\04_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\04		22556
+	446933489	02	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\02_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\02		30940
+	543406956	05	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\05_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\05		22164
+	566761887	01	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\01_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\01		17824
+	929679060	07	E:\_Heo_Dev\Unity\Unity_WwiseProject\.cache\Linux\SFX\07_10C4C929.wem		\Actor-Mixer Hierarchy\Test Work Unit\Foot\Rock\07		19424
+

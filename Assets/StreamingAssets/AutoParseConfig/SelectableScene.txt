@@ -1,0 +1,10 @@
+﻿#场景Id	场景名称	描述	是否组队	游戏类型	地图类型	玩法类型
+sceneId	sceneName	disPlayName	isTeamMode	gameModeType	isFormalMap	gameMode
+int	string	string	bool	string	bool	string
+						
+6	101_LollipopFactory	Lollipop Factory	TRUE	CaptureTheFlagTeamMode	TRUE	CaptureTheFlag
+9	Ichiban	Ichiban	FALSE	RoundBaseSolo	TRUE	RoundBase
+10	RedOctober	Red October	FALSE	RoundBaseSolo	TRUE	RoundBase
+11	BrokenArrow	Broken Arrow	FALSE	RoundBaseSolo	TRUE	RoundBase
+12	102_SteamTrainRush	Steam Train Rush	TRUE	CaptureTheFlagTeamMode	TRUE	CaptureTheFlag
+13	104_BalloonRunner	Balloon Runner	TRUE	CaptureTheFlagTeamMode	TRUE	CaptureTheFlag

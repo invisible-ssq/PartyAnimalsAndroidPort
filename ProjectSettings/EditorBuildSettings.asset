@@ -1,0 +1,7 @@
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+    - enabled: 1
+      path: Assets/Scenes/Bootstrap.unity
+      guid: 7c1e5a9b2d4f6081a3b5c7d9e1f2a4b6

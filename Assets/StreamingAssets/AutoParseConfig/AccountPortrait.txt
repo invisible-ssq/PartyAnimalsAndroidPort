@@ -1,0 +1,37 @@
+﻿#名字	值	
+ShortCode	Name	GetWay
+string	string	int
+
+200	Portrait1	0
+201	Portrait2	0
+202	Portrait3	0
+203	Portrait4	0
+204	Portrait5	0
+205	Portrait6	0
+206	Portrait7	0
+207	Portrait8	0
+208	Portrait9	0
+209	Portrait10	0
+210	Portrait11	0
+211	Portrait12	0
+212	Portrait13	0
+213	Portrait14	0
+214	Portrait15	0
+215	Portrait16	0
+216	Portrait17	0
+217	Portrait18	0
+218	Portrait19	0
+219	Portrait20	0
+220	Portrait21	0
+221	Portrait22	0
+222	Portrait23	0
+223	Portrait24	0
+224	Portrait25	0
+225	Portrait26	0
+226	Portrait27	0
+227	Portrait28	0
+228	Portrait29	0
+229	Portrait30	0
+230	Portrait31	0
+231	Portrait32	0
+232	Portrait33	0
